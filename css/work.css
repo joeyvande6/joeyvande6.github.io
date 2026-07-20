@@ -1,0 +1,140 @@
+/* ==========================================================================
+   PROJECTS-PAGINA (projects.html)
+   Losse stylesheet, alleen voor deze pagina. Gebruikt dezelfde
+   kleurvariabelen als main.css (zie css/main.css bovenin).
+   ========================================================================== */
+
+.projects-page {
+  padding: 140px var(--container-padding) var(--section-padding-y);
+}
+
+.projects-page-container {
+  max-width: var(--container-max);
+  margin-inline: auto;
+}
+
+/* ---- Titel: "My" wit + "Projects" blauw ---- */
+.projects-page-title {
+  text-align: center;
+  font-size: clamp(2.5rem, 6vw, 4rem);
+  font-weight: var(--fw-black);
+  color: var(--color-white);
+  margin-bottom: 100px;
+}
+
+.projects-page-title .accent {
+  color: var(--color-accent);
+  font-style: italic;
+}
+
+/* ---- Eén projectrij: foto + tekst naast elkaar ----
+   Standaard: foto links, tekst rechts. Voeg .project-row--reverse toe
+   voor de omgekeerde volgorde (tekst links, foto rechts) — zie HTML. */
+.project-row {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 70px;
+  margin-bottom: 130px;
+}
+
+.project-row:last-child {
+  margin-bottom: 0;
+}
+
+/* ---- Foto-kaart: blauwe rand, lichte kanteling, bijschrift eronder ---- */
+.project-row-image {
+  text-align: center;
+}
+
+.project-row-image img {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  border: 3px solid var(--color-accent);
+  border-radius: var(--radius-md);
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.35);
+  transform: rotate(-3deg);
+  transition: transform 0.3s ease;
+}
+
+/* Rijen zonder .project-row--reverse kantelen de andere kant op,
+   zodat het geheel een beetje afwisselt */
+.project-row--reverse .project-row-image img {
+  transform: rotate(3deg);
+}
+
+.project-row-image:hover img {
+  transform: rotate(0deg) scale(1.02);
+}
+
+.project-row-caption {
+  margin-top: 18px;
+  font-size: 0.95rem;
+  color: var(--color-white);
+}
+
+/* ---- Tekstblok ---- */
+.project-row-label {
+  font-size: 32px;
+  font-weight: var(--fw-bold);
+  color: var(--color-white);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 14px;
+}
+
+.project-row-text p {
+  color: var(--color-text-muted);
+  margin-bottom: 24px;
+}
+
+.project-row-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--color-accent);
+  font-weight: var(--fw-semibold);
+  font-size: 0.9rem;
+  transition: gap 0.2s ease;
+}
+
+.project-row-link:hover {
+  gap: 14px;
+}
+
+
+
+
+/* ---- Mobiel: rijen worden 1 kolom, foto altijd boven de tekst ---- */
+@media (max-width: 900px) {
+  .project-row,
+  .project-row--reverse {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    margin-bottom: 90px;
+  }
+
+  .project-row--reverse .project-row-text {
+    order: 2;
+  }
+
+  .project-row--reverse .project-row-image {
+    order: 1;
+  }
+
+  .project-row-image img,
+  .project-row--reverse .project-row-image img {
+    transform: rotate(0deg);
+  }
+
+  .project-row-badge {
+    top: -18px;
+  }
+}
+
+/* Actieve nav-link duidelijk markeren op deze pagina */
+.nav-links a.is-active {
+  background-color: rgba(255, 255, 255, 0.25);
+}

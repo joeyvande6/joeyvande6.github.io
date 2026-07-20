@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects — Joey Blokland</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/work.css">
+  <link rel="icon" href="img/favicon.png">
+</head>
+<body>
+
+  <canvas id="bg-particles"></canvas>
+
+  <!-- ============ HEADER / NAV ============ -->
+  <header class="site-header">
+    <nav class="navbar">
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html#home">Home</a></li>
+        <li><a href="work.html" class="is-active">Projects</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+
+      <a href="index.html#home" class="logo">
+        <img src="img/jb-logo.png" alt="logo">
+      </a>
+
+      <div class="nav-right">
+        <a href="contact.html" class="btn btn-primary nav-contact">Contact</a>
+
+        <button class="hamburger-toggle" id="hamburger-toggle" aria-label="Menu openen" aria-expanded="false" aria-controls="nav-links">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </nav>
+    <div class="nav-overlay" id="nav-overlay"></div>
+  </header>
+
+  <!-- ============ PROJECTS PAGE ============ -->
+  <main class="projects-page">
+    <div class="projects-page-container">
+
+      <h1 class="projects-page-title">My <span class="accent">Projects</span></h1>
+
+      <!-- Rij 1: foto links, tekst rechts -->
+      <div class="project-row">
+        <div class="project-row-image">
+          <img src="img/fittracker.png" alt="Screenshot van de FitnessTracker website">
+          <p class="project-row-caption">Fitnesstracker</p>
+        </div>
+
+        <div class="project-row-text">
+          <p class="project-row-label">FitnessTracker Website</p>
+          <p>
+            FitnessTracker is a modern fitness web application designed to help users achieve their fitness goals. The platform allows users to explore exercises, generate personalized workout plans, and organize their training schedules through an intuitive and responsive interface. This project strengthened my frontend development skills and taught me how to create engaging user experiences using modern web technologies such as HTML, CSS, JavaScript and Node.js.
+          </p>
+          <a target="_blank" href="https://github.com/Nickelodeon-Bruh/Fittracker" class="project-row-link">
+            View on Github &rarr;
+          </a>
+        </div>
+
+      </div>
+
+      <!-- Rij 2: tekst links, foto rechts -->
+      <div class="project-row project-row--reverse">
+        <div class="project-row-text">
+          <p class="project-row-label">Hospital Management System</p>
+          <p>
+            The Hospital Management System is a desktop application developed to simplify hospital administration and improve patient management. The system enables staff to manage patient records, appointments, doctors, and medical information efficiently. Through this project, I gained valuable experience in object-oriented programming, database design, and building structured software applications.
+          </p>
+          <a target="_blank" href="https://github.com/joeyvande6/HealthPortal" class="project-row-link">
+            View on Github &rarr;
+          </a>
+        </div>
+
+        <div class="project-row-image">
+          <img src="img/java-project.png" alt="Figma design van de FitnessTracker app">
+          <p class="project-row-caption">Java+MySQL Project</p>
+        </div>
+
+      </div>
+
+      <!-- Rij 3: foto links, tekst rechts -->
+      <div class="project-row">
+        <div class="project-row-image">
+          <img src="img/aquafix.jpeg" alt="Foto van het Aquafix team">
+          <p class="project-row-caption">Arduino Project</p>
+        </div>
+
+        <div class="project-row-text">
+          <p class="project-row-label">Aquafix</p>
+          <p>
+            AquaFix is a team project focused on developing a small Arduino-powered vehicle capable of detecting and removing water from affected areas. The car uses sensors to identify water and automatically activates a pump to suck it up. Throughout this project, I collaborated with my team to design, program, and test the system, gaining valuable experience in embedded systems, hardware integration, and C++ programming for Arduino.
+          </p>
+        </div>
+
+
+      </div>
+
+      <!-- Rij 4: tekst links, foto rechts -->
+      <div class="project-row project-row--reverse">
+        <div class="project-row-text">
+          <p class="project-row-label">FitnessTracker UI/UX Design</p>
+          <p>
+            The UI/UX design for FitnessTracker was created in Figma with a strong focus on usability, accessibility, and modern design principles. Every screen was carefully planned to provide a smooth and intuitive user experience while maintaining a clean and visually appealing interface. This project improved my design thinking and prototyping skills.
+          </p>
+          <a target="_blank" href="https://www.figma.com/design/ErvOZJ5y8RTOcfialuf9Qs/FitnessTracker-Website?node-id=0-1&p=f&t=ppXkK9imNhilu2ac-0" class="project-row-link">
+            View in Figma &rarr;
+          </a>
+        </div>
+
+        <div class="project-row-image">
+          <img src="img/fittracker-figmadesign.png" alt="Figma design van de FitnessTracker app">
+          <p class="project-row-caption">Figma design</p>
+        </div>
+
+      </div>
+
+    </div>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer" id="contact">
+    <div class="footer-card">
+
+      <div class="footer-top">
+        <a href="index.html" class="logo">
+          <img src="img/jb-logo.png" alt="Joey Blokland logo">
+        </a>
+
+        <div class="footer-col">
+          <h3>Navigation</h3>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="work.html">Projects</a></li>
+            <li><a href="about.html">About</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Contact</h3>
+          <ul>
+            <li>Hindilaan, Paramaribo</li>
+            <li><a href="tel:+597725579">(597) 8725579</a></li>
+            <li><a href="mailto:j.blokland@unasat.sr">j.blokland@unasat.sr</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Follow on</h3>
+          <ul class="social-list">
+            <li>
+              <a href="https://www.facebook.com/profile.php?id=100076640910195" aria-label="Facebook" class="social-icon social-facebook">
+                <img src="img/facebook-svg.svg" alt="facebook logo">
+              </a>
+            </li>
+            <li>
+              <a href="https://github.com/joeyvande6?tab=repositories" aria-label="Github" class="social-icon social-github">
+                <img src="img/github-svg.svg" alt="github logo">
+              </a>
+            </li>
+            <li>
+              <a href="https://www.linkedin.com/in/joey-blokland-a1231a37b/" aria-label="LinkedIn" class="social-icon social-linkedin">
+                <img src="img/linkedin-svg.svg" alt="linkedin logo">
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-links-row">
+        <a href="https://www.linkedin.com/in/joey-blokland-a1231a37b/" target="_blank" class="footer-link">
+          <img src="img/linkedin-svg.svg" alt="linkedin logo">
+          linkedin.com/in/joey-blokland
+        </a>
+        <a href="https://github.com/joeyvande6?tab=repositories" target="_blank" class="footer-link">
+          <img src="img/github-svg.svg" alt="github logo">
+          github.com/joeyvande6
+        </a>
+        <a href="work.html" class="footer-link footer-back-to-top">
+          &uarr; Back to top
+        </a>
+      </div>
+
+      <div class="footer-bottom">
+        <h2>Joey Blokland</h2>
+      </div>
+
+    </div>
+  </footer>
+
+  <script src="js/work.js"></script>
+</body>
+</html>
