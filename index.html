@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Joey Blokland — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="icon" href="img/favicon.png">
+</head>
+<body>
+
+   <canvas id="bg-particles"></canvas>
+
+  <!-- ============ HEADER / NAV ============ -->
+<header class="site-header">
+  <nav class="navbar">
+
+    <ul class="nav-links" id="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="about.html">About</a></li>
+
+    </ul>
+
+    <a href="index.html" class="logo">
+      <img src="img/jb-logo.png" alt="logo">
+    </a>
+
+    <div class="nav-right">
+      <a href="contact.html" class="btn btn-primary nav-contact">Contact</a>
+
+      <button class="hamburger-toggle" id="hamburger-toggle" aria-label="Menu openen" aria-expanded="false" aria-controls="nav-links">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+
+  </nav>
+  <div class="nav-overlay" id="nav-overlay"></div>
+</header>
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="home">
+    <div class="hero-bg-image"></div>
+
+    <div class="hero-content">
+      <p class="eyebrow">Hello, I am</p>
+      <h1 class="hero-title"><span class="typing-text">Joey Blokland</span><span class="typing-cursor" aria-hidden="true">|</span></h1>
+      <p class="hero-text">
+        I'm a software engineer and student passionate about building clean, functional web experiences from front to back. I help clients and teams turn ideas into reality.
+      </p>
+
+      <div class="hero-buttons">
+        <a href="projects.html" class="btn btn-dark">View My Work</a>
+        <a href="contact.html" class="btn btn-light">Hire Me &rarr;</a>
+      </div>
+
+      <ul class="social-list">
+        <li>
+          <a href="https://www.facebook.com/profile.php?id=100076640910195" target="_blank" aria-label="Facebook" class="social-icon social-facebook">
+            <img src="img/facebook-svg.svg" alt="facebook logo">
+          </a>
+        </li>
+        <li>
+          <a href="https://github.com/joeyvande6?tab=repositories" target="_blank" aria-label="github" class="social-icon social-github">
+            <img src="img/github-svg.svg" alt="github logo">
+          </a>
+        </li>
+        <li>
+          <a href="https://www.linkedin.com/in/joey-blokland-a1231a37b/" target="_blank" aria-label="LinkedIn" class="social-icon social-linkedin">
+            <img src="img/linkedin-svg.svg" alt="linkedin logo">
+          </a>
+        </li>
+      </ul>
+    </div>
+
+    <figure class="hero-photo">
+      <img src="img/joey1.jpeg" alt="Portretfoto van Joey">
+    </figure>
+  </section>
+
+  <!-- ============ ABOUT ME ============ -->
+  <section class="about" id="about">
+    <div class="about-grid">
+      <div class="about-photo">
+        <img src="img/joey2.jpeg" alt="Foto van Joey">
+      </div>
+
+      <div class="about-text">
+        <p class="about-label">About Me</p>
+
+        <h2 class="about-heading">
+          <span class="accent">Driven,</span> innovative<br>
+          Software <span class="accent">Developer</span>
+        </h2>
+
+        <p class="about-description">
+          Hi, I'm Joey, a freelance software developer and Software Engineering student with a passion for creating digital experiences that make an impact. I enjoy turning ideas into functional, modern, and responsive websites and applications. I'm continuously learning new technologies to deliver solutions that are efficient, scalable, and built to last.  
+        </p>
+
+        <ul class="about-checklist">
+          <li>
+            <span class="check-icon">
+             <img src="img/checkmark-svg.svg" alt="checkmark">
+            </span>
+            Responsive Website Development
+          </li>
+          <li>
+            <span class="check-icon">
+             <img src="img/checkmark-svg.svg" alt="checkmark">
+            </span>
+            Modern & Clean UI Design
+          </li>
+          <li>
+            <span class="check-icon">
+             <img src="img/checkmark-svg.svg" alt="checkmark">
+            </span>
+            Custom Software Solutions
+          </li>
+        </ul>
+
+        <a href="about.html" class="btn btn-primary about-cta">
+          Read more &rarr;
+        </a>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============ SKILLS ============ -->
+  <section class="skills">
+    <h2 class="section-title">Skills</h2>
+
+    <ul class="skills-list">
+      <li class="skill-card">
+        <span class="skill-icon">
+          <img src="img/frontend-svg.svg" alt="frontend icon">
+        </span>
+        <div class="skill-body">
+          <h3>Frontend Development</h3>
+          <p>I build responsive, user-friendly interfaces using HTML, CSS, and JavaScript. I focus on clean code, smooth interactions, and designs that work well on any device.</p>
+        </div>
+      </li>
+
+      <li class="skill-card">
+        <span class="skill-icon">
+         <img src="img/backend-svg.svg" alt="backend icon">
+        </span>
+        <div class="skill-body">
+          <h3>Backend Development</h3>
+          <p>I develop reliable server-side logic, APIs, and database structures using Node.js. My focus is on writing code that's secure, scalable, and easy to maintain</p>
+        </div>
+      </li>
+
+      <li class="skill-card">
+        <span class="skill-icon">
+         <img src="img/figma-svg.svg" alt="UI/UX icon">
+        </span>
+        <div class="skill-body">
+          <h3>UI/UX Designer</h3>
+          <p>I design intuitive, visually appealing interfaces that put the user first. I make sure every product is both functional and easy to use</p>
+        </div>
+      </li>
+    </ul>
+  </section>
+
+   <!-- ============ MY ROLES (timeline) ============ -->
+  <section class="roles">
+    <h2 class="section-title">My roles</h2>
+
+    <ul class="roles-timeline">
+      <li class="roles-item roles-item--right">
+        <span class="roles-dot"></span>
+        <div class="roles-box">
+          <h3>Pool Boy (Part Time)</h3>
+          <p>Residence Inn</p>
+          <p>2022 - 2024</p>
+        </div>
+      </li>
+
+      <li class="roles-item roles-item--left">
+        <span class="roles-dot"></span>
+        <div class="roles-box">
+          <h3>Customer Service Employee</h3>
+          <p>Yource Suriname</p>
+          <p>2024 - 2025</p>
+        </div>
+      </li>
+
+      <li class="roles-item roles-item--right">
+        <span class="roles-dot"></span>
+        <div class="roles-box">
+          <h3>Data Entry Specialist</h3>
+          <p>Custom Connect</p>
+          <p>2025 - Present</p>
+        </div>
+      </li>
+    </ul>
+  </section>
+
+ <!-- ============ MY PROJECTS ============ -->
+  <section class="projects" id="work">
+    <h2 class="section-title">My projects</h2>
+
+    <ul class="projects-fan">
+      <li class="project-card">
+        <a href="projects.html" class="project-card-link">
+          <div class="project-thumb">
+            <img src="img/fittracker.png" alt="Screenshot van het FitnessTracker project">
+          </div>
+          <p class="project-caption">FitnessTracker</p>
+        </a>
+      </li>
+
+      <li class="project-card">
+        <a href="projects.html" class="project-card-link">
+          <div class="project-thumb">
+            <img src="img/java-project.png" alt="Java Logo">
+          </div>
+          <p class="project-caption">Hospital CMS</p>
+        </a>
+      </li>
+
+      <li class="project-card">
+        <a href="projects.html" class="project-card-link">
+          <div class="project-thumb">
+            <img src="img/aquafix.jpeg" alt="Foto van het Aquafix team">
+          </div>
+          <p class="project-caption">Aquafix</p>
+        </a>
+      </li>
+
+      <li class="project-card">
+        <a href="projects.html" class="project-card-link">
+          <div class="project-thumb">
+            <img src="img/fittracker-figmadesign.png" alt="Figma Design">
+          </div>
+          <p class="project-caption">UI/UX Design</p>
+        </a>
+      </li>
+    </ul>
+  </section>
+
+ <!-- ============ FOOTER ============ -->
+  <footer class="site-footer" id="contact">
+    <div class="footer-card">
+
+      <div class="footer-top">
+        <a href="index.html" class="logo">
+          <img src="img/jb-logo.png" alt="Joey Blokland logo">
+        </a>
+
+        <div class="footer-col">
+          <h3>Navigation</h3>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="about.html">About</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Contact</h3>
+          <ul>
+            <li>Hindilaan, Paramaribo</li>
+            <li><a href="tel:+597725579">(597) 8725579</a></li>
+            <li><a href="mailto:j.blokland@unasat.sr">j.blokland@unasat.sr</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Follow on</h3>
+          <ul class="social-list">
+            <li>
+              <a href="https://www.facebook.com/profile.php?id=100076640910195" aria-label="Facebook" class="social-icon social-facebook">
+                <img src="img/facebook-svg.svg" alt="facebook logo">
+              </a>
+            </li>
+            <li>
+              <a href="https://github.com/joeyvande6?tab=repositories" aria-label="Github" class="social-icon social-github">
+                <img src="img/github-svg.svg" alt="github logo">
+              </a>
+            </li>
+            <li>
+              <a href="https://www.linkedin.com/in/joey-blokland-a1231a37b/" aria-label="LinkedIn" class="social-icon social-linkedin">
+                <img src="img/linkedin-svg.svg" alt="linkedin logo">
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Horizontale linkjes-rij, zoals op de referentie-site -->
+      <div class="footer-links-row">
+        <a href="https://www.linkedin.com/in/joey-blokland-a1231a37b/" target="_blank" class="footer-link">
+          <img src="img/linkedin-svg.svg" alt="linkedin logo">
+          linkedin.com/in/joey-blokland
+        </a>
+        <a href="https://github.com/joeyvande6?tab=repositories" target="_blank" class="footer-link">
+          <img src="img/github-svg.svg" alt="github logo">
+          github.com/joeyvande6
+        </a>
+        <a href="index.html" class="footer-link footer-back-to-top">
+          &uarr; Back to top
+        </a>
+      </div>
+      <div class="footer-bottom">
+        <h2>Joey Blokland</h2>
+      </div>
+
+    </div>
+  </footer>
+  <script src="js/script.js"></script>
+</body>
+</html>

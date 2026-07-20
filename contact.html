@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — Joey Blokland</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/contact.css">
+  <link rel="icon" href="img/favicon.png">
+</head>
+<body>
+
+  <canvas id="bg-particles"></canvas>
+
+  <!-- ============ HEADER / NAV ============ -->
+  <header class="site-header">
+    <nav class="navbar">
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="about.html">About</a></li>
+
+      </ul>
+
+      <a href="index.html" class="logo">
+        <img src="img/jb-logo.png" alt="logo">
+      </a>
+
+      <div class="nav-right">
+        <a href="contact.html" class="btn btn-primary nav-contact is-active">Contact</a>
+
+        <button class="hamburger-toggle" id="hamburger-toggle" aria-label="Menu openen" aria-expanded="false" aria-controls="nav-links">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </nav>
+    <div class="nav-overlay" id="nav-overlay"></div>
+  </header>
+
+  <!-- ============ CONTACT PAGE ============ -->
+  <main class="contact-page">
+    <div class="contact-page-container">
+      <div class="contact-page-grid">
+
+        <!-- Linkerkant: tekst + contactgegevens -->
+        <div class="contact-page-info">
+          <p class="contact-page-label">Contact</p>
+
+          <h1 class="contact-page-heading">
+            Get In Touch
+          </h1>
+
+          <p class="contact-page-description">
+            Send your idea, project details or an early concept. I'll help turn it
+            into a polished, working product with clean code and a solid structure.
+          </p>
+
+          <div class="contact-page-details">
+            <div class="contact-detail">
+              <span class="contact-detail-icon">
+                <img src="img/email-svg.svg" alt="email icon">
+              </span>
+              <div>
+                <p class="contact-detail-label">Email</p>
+                <a href="mailto:j.blokland@unasat.sr">j.blokland@unasat.sr</a>
+              </div>
+            </div>
+
+            <div class="contact-detail">
+              <span class="contact-detail-icon">
+                <img src="img/location-svg.svg" alt="location icon">
+              </span>
+              <div>
+                <p class="contact-detail-label">Location</p>
+                <p>Paramaribo, Suriname</p>
+              </div>
+            </div>
+          </div>
+
+          <ul class="social-list contact-page-socials">
+            <li>
+              <a href="https://www.facebook.com/profile.php?id=100076640910195" aria-label="Facebook" class="social-icon social-facebook">
+                <img src="img/facebook-svg.svg" alt="facebook logo">
+              </a>
+            </li>
+            <li>
+              <a href="https://github.com/joeyvande6?tab=repositories" target="_blank" aria-label="Github" class="social-icon social-github">
+                <img src="img/github-svg.svg" alt="github logo">
+              </a>
+            </li>
+            <li>
+              <a href="https://www.linkedin.com/in/joey-blokland-a1231a37b/" target="_blank" aria-label="LinkedIn" class="social-icon social-linkedin">
+                <img src="img/linkedin-svg.svg" alt="linkedin logo">
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Rechterkant: glazen formulier-kaart -->
+        <div class="contact-page-form-card">
+          <div class="contact-page-form-header">
+            <div>
+              <p class="contact-page-form-label">Project form</p>
+              <h2>Tell me more.</h2>
+            </div>
+          </div>
+
+          <form class="contact-page-form" id="contact-form">
+            <div class="form-row">
+              <div class="form-field">
+                <label for="first-name">First name</label>
+                <input type="text" id="first-name" name="first-name" required>
+              </div>
+              <div class="form-field">
+                <label for="last-name">Last name</label>
+                <input type="text" id="last-name" name="last-name" required>
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" required>
+            </div>
+
+            <div class="form-field">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="3" placeholder="Tell me what you want to build..."></textarea>
+            </div>
+
+            <div class="contact-page-form-footer">
+              <button type="submit" class="btn btn-light contact-page-submit">
+                Submit
+              </button>
+            </div>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="footer-card">
+
+      <div class="footer-top">
+        <a href="index.html#home" class="logo">
+          <img src="img/jb-logo.png" alt="Joey Blokland logo">
+        </a>
+
+        <div class="footer-col">
+          <h3>Navigation</h3>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="about.html">About</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Contact</h3>
+          <ul>
+            <li>Hindilaan, Paramaribo</li>
+            <li><a href="tel:+597725579">(597) 8725579</a></li>
+            <li><a href="mailto:j.blokland@unasat.sr">j.blokland@unasat.sr</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Follow on</h3>
+          <ul class="social-list">
+            <li>
+              <a href="https://www.facebook.com/profile.php?id=100076640910195" aria-label="Facebook" class="social-icon social-facebook">
+                <img src="img/facebook-svg.svg" alt="facebook logo">
+              </a>
+            </li>
+            <li>
+              <a href="https://github.com/joeyvande6?tab=repositories" aria-label="Github" class="social-icon social-github">
+                <img src="img/github-svg.svg" alt="github logo">
+              </a>
+            </li>
+            <li>
+              <a href="https://www.linkedin.com/in/joey-blokland-a1231a37b/" aria-label="LinkedIn" class="social-icon social-linkedin">
+                <img src="img/linkedin-svg.svg" alt="linkedin logo">
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-links-row">
+        <a href="https://www.linkedin.com/in/joey-blokland-a1231a37b/" target="_blank" class="footer-link">
+          <img src="img/linkedin-svg.svg" alt="linkedin logo">
+          linkedin.com/in/joey-blokland
+        </a>
+        <a href="https://github.com/joeyvande6?tab=repositories" target="_blank" class="footer-link">
+          <img src="img/github-svg.svg" alt="github logo">
+          github.com/joeyvande6
+        </a>
+        <a href="contact.html" class="footer-link footer-back-to-top">
+          &uarr; Back to top
+        </a>
+      </div>
+
+      <div class="footer-bottom">
+        <h2>Joey Blokland</h2>
+      </div>
+
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+  <script src="js/contact.js"></script>
+</body>
+</html>

@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About — Joey Blokland</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/about.css">
+  <link rel="icon" href="img/favicon.png">
+</head>
+<body>
+
+  <canvas id="bg-particles"></canvas>
+
+  <!-- ============ HEADER / NAV ============ -->
+  <header class="site-header">
+    <nav class="navbar">
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html#home">Home</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="about.html" class="is-active">About</a></li>
+
+      </ul>
+
+      <a href="index.html#home" class="logo">
+        <img src="img/jb-logo.png" alt="logo">
+      </a>
+
+      <div class="nav-right">
+        <a href="contact.html" class="btn btn-primary nav-contact">Contact</a>
+
+        <button class="hamburger-toggle" id="hamburger-toggle" aria-label="Menu openen" aria-expanded="false" aria-controls="nav-links">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </nav>
+    <div class="nav-overlay" id="nav-overlay"></div>
+  </header>
+
+  <!-- ============ ABOUT PAGE ============ -->
+  <main class="about-page">
+    <div class="about-page-container">
+
+      <h1 class="about-page-title">
+        <span class="about-page-title-script">A little</span>
+        <span class="about-page-title-bold">ABOUT ME</span>
+      </h1>
+
+      <div class="about-page-grid">
+
+        <!-- Linkerkolom: blijft op zijn plaats staan tijdens het scrollen -->
+        <div class="about-page-photo-col">
+          <div class="about-page-polaroid">
+            <div class="about-page-photo">
+              <img src="img/joey2.jpeg" alt="Foto van Joey Blokland">
+            </div>
+            <p class="about-page-caption">Joey Blokland</p>
+          </div>
+        </div>
+
+        <!-- Rechterkolom: scrolt gewoon door tot aan de tijdlijn -->
+        <div class="about-page-content-col">
+          <p class="about-page-greeting">Hello!</p>
+          <h2 class="about-page-subheading">I'm Joey</h2>
+
+          <p>
+            I'm a Software Engineering student at UNASAT and an aspiring freelance software developer with a passion for creating modern, user-friendly digital experiences. I enjoy turning ideas into functional websites and web applications that combine clean design with efficient code.
+          </p>
+
+          <p>
+            My interests include frontend and backend development, UI/UX design, and continuously learning new technologies. Every project is an opportunity to improve my skills, solve real-world problems, and create software that delivers value to users. My goal is to grow as a developer while helping businesses and individuals bring their ideas to life through technology.
+          </p>
+
+          <p>
+            Outside of coding, I enjoy playing football, gaming, and watching movies and TV series. These hobbies help me relax, stay creative, and maintain a healthy balance between work and personal life.
+          </p>
+
+          <img class="about-page-signature" src="img/signature.png" alt="">
+
+ 
+           <ul class="about-page-timeline">
+            <li class="about-page-timeline-item">
+              <span class="about-page-timeline-dot"></span>
+              <div class="about-page-timeline-content">
+                <img src="img/unasat-logo.png" alt="unasat logo">
+                <div class="about-page-timeline-text">
+                  <h3>2024 - present</h3>
+                  <p>UNASAT</p>
+                </div>
+              </div>
+            </li>
+
+            <li class="about-page-timeline-item">
+              <span class="about-page-timeline-dot"></span>
+              <div class="about-page-timeline-content">
+                <img src="img/ams-logo.jpg" alt="ams logo">
+                <div class="about-page-timeline-text">
+                  <h3>2020 - 2024</h3>
+                  <p>Algemene Middelbare School</p>
+                </div>
+              </div>
+            </li>
+
+            <li class="about-page-timeline-item">
+              <span class="about-page-timeline-dot"></span> 
+              <div class="about-page-timeline-content">
+                <img src="img/antonleeuwin-logo.png" alt="antonleeuwin logo">
+                <div class="about-page-timeline-text">
+                  <h3>2016 - 2020</h3>
+                  <p>MULO Anton Leeuwin</p>
+                </div>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </main>
+   <!-- ============ FOOTER ============ -->
+  <footer class="site-footer" id="contact">
+    <div class="footer-card">
+
+      <div class="footer-top">
+        <a href="index.html" class="logo">
+          <img src="img/jb-logo.png" alt="Joey Blokland logo">
+        </a>
+
+        <div class="footer-col">
+          <h3>Navigation</h3>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="about.html">About</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Contact</h3>
+          <ul>
+            <li>Hindilaan, Paramaribo</li>
+            <li><a href="tel:+597725579">(597) 8725579</a></li>
+            <li><a href="mailto:j.blokland@unasat.sr">j.blokland@unasat.sr</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Follow on</h3>
+          <ul class="social-list">
+            <li>
+              <a href="https://www.facebook.com/profile.php?id=100076640910195" aria-label="Facebook" class="social-icon social-facebook">
+                <img src="img/facebook-svg.svg" alt="facebook logo">
+              </a>
+            </li>
+            <li>
+              <a href="https://github.com/joeyvande6?tab=repositories" aria-label="Github" class="social-icon social-github">
+                <img src="img/github-svg.svg" alt="github logo">
+              </a>
+            </li>
+            <li>
+              <a href="https://www.linkedin.com/in/joey-blokland-a1231a37b/" aria-label="LinkedIn" class="social-icon social-linkedin">
+                <img src="img/linkedin-svg.svg" alt="linkedin logo">
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Horizontale linkjes-rij, zoals op de referentie-site -->
+      <div class="footer-links-row">
+        <a href="https://www.linkedin.com/in/joey-blokland-a1231a37b/" target="_blank" class="footer-link">
+          <img src="img/linkedin-svg.svg" alt="linkedin logo">
+          linkedin.com/in/joey-blokland
+        </a>
+        <a href="https://github.com/joeyvande6?tab=repositories" target="_blank" class="footer-link">
+          <img src="img/github-svg.svg" alt="github logo">
+          github.com/joeyvande6
+        </a>
+        <a href="about.html" class="footer-link footer-back-to-top">
+          &uarr; Back to top
+        </a>
+      </div>
+      <div class="footer-bottom">
+        <h2>Joey Blokland</h2>
+      </div>
+
+    </div>
+  </footer>
+   <script src="js/about.js"></script>
+
+</body>
+</html>

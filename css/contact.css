@@ -1,0 +1,226 @@
+/* ==========================================================================
+   CONTACT-PAGINA (contact.html)
+   Losse stylesheet, alleen voor deze pagina. Gebruikt dezelfde
+   kleurvariabelen als main.css (zie css/main.css bovenin).
+   ========================================================================== */
+
+.contact-page {
+  padding: 140px var(--container-padding) var(--section-padding-y);
+}
+
+.contact-page-container {
+  max-width: var(--container-max);
+  margin-inline: auto;
+}
+
+.contact-page-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: start;
+}
+
+/* ---- Linkerkant: tekst + contactgegevens ---- */
+.contact-page-label {
+  font-size: 0.8rem;
+  font-weight: var(--fw-bold);
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+  margin-bottom: 20px;
+}
+
+.contact-page-heading {
+  font-size: clamp(2.2rem, 4.5vw, 3.4rem);
+  font-weight: var(--fw-black);
+  line-height: 1.15;
+  color: var(--color-white);
+  text-transform: capitalize;
+  margin-bottom: 24px;
+  background: linear-gradient(90deg, var(--color-accent), #8ec5ff, var(--color-white));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+
+.contact-page-description {
+  color: var(--color-text-muted);
+  max-width: 440px;
+  margin-bottom: 40px;
+}
+
+.contact-page-details {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  margin-bottom: 36px;
+}
+
+.contact-detail {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.contact-detail-icon {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+}
+
+.contact-detail-label {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--color-text-muted);
+  margin-bottom: 4px;
+}
+
+.contact-detail a,
+.contact-detail p {
+  color: var(--color-white);
+  font-size: 0.95rem;
+}
+
+.contact-page-socials {
+  gap: 12px;
+}
+
+/* ---- Rechterkant: glazen formulier-kaart ---- */
+.contact-page-form-card {
+  background: rgba(16, 34, 92, 0.5);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 24px;
+  padding: 40px;
+  box-shadow: 0 30px 60px rgba(0, 0, 0, 0.4);
+}
+
+.contact-page-form-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: 32px;
+}
+
+.contact-page-form-label {
+  font-size: 0.75rem;
+  font-weight: var(--fw-bold);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-accent);
+  margin-bottom: 8px;
+}
+
+.contact-page-form-header h2 {
+  font-size: 1.5rem;
+  color: var(--color-white);
+}
+
+
+/* ---- Formuliervelden: minimalistisch, alleen een onderlijn ---- */
+
+
+.form-field {
+  margin-bottom: 24px;
+}
+
+.form-field label {
+  display: block;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--color-text-muted);
+  margin-bottom: 8px;
+}
+
+.form-field input,
+.form-field select,
+.form-field textarea {
+  width: 100%;
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  color: var(--color-white);
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  padding: 6px 0;
+  transition: border-color 0.2s ease;
+}
+
+.form-field textarea {
+  resize: vertical;
+  min-height: 60px;
+}
+
+.form-field input::placeholder,
+.form-field textarea::placeholder {
+  color: rgba(255, 255, 255, 0.35);
+}
+
+.form-field input:focus,
+.form-field select:focus,
+.form-field textarea:focus {
+  outline: none;
+  border-bottom-color: var(--color-accent);
+}
+
+.form-field select {
+  cursor: pointer;
+}
+
+.form-field select option {
+  background-color: var(--color-navy-dark);
+  color: var(--color-white);
+}
+
+.contact-page-form-footer {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 16px;
+  margin-top: 8px;
+}
+
+.contact-page-form-footer p {
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+  max-width: 220px;
+}
+
+.contact-page-submit {
+  width: 100%;
+  justify-content: center;
+  background-color:var(--color-accent);
+  color: var(--color-white);
+  border: none;
+  border-radius: 999px;
+  padding: 18px 32px;
+}
+
+/* Actieve nav-link duidelijk markeren op deze pagina */
+.nav-contact.is-active {
+  background-color: var(--color-accent);
+}
+
+/* ---- Mobiel: alles onder elkaar ---- */
+@media (max-width: 900px) {
+  .contact-page-grid {
+    grid-template-columns: 1fr;
+    gap: 50px;
+  }
+
+  .contact-page-form-card {
+    padding: 28px;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+}
