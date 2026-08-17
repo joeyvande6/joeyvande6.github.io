@@ -223,6 +223,12 @@ h1, h2, h3 {
   background-color: rgba(255, 255, 255, 0.25);
 }
 
+/* Het "Contact"-item in nav-links is alleen bedoeld voor het mobiele
+   uitklapmenu — op desktop staat Contact al als los knopje in .nav-right */
+.nav-links li.nav-link-mobile-only {
+  display: none;
+}
+
 .logo img {
   height: 32px;
 }
@@ -902,6 +908,10 @@ h1, h2, h3 {
   .nav-links li {
     width: 100%;
     text-align: center;
+  }
+
+  .nav-links li.nav-link-mobile-only {
+    display: block;
   }
 
   .nav-links a {
